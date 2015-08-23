@@ -1,43 +1,34 @@
 This is a list of tasks and issues that might be worth to implement or fix, however it is not an authoritative list of things that must be done, it is a collection of random things popping up during development. Thus not everything in here might be well thought out or really worth to implement. Use your brain before implementing anything on this list and always think about how useful a new feature would be in the context of the whole game or if a potential performance enhancement, actually enhances anything at all. 
-
 The list is incomplete and is just a rough outline, but it does feature some of our bigger issues.
+See this project's [issues page](https://github.com/SuperTux/supertux/issues) to find a full list of issues.
 
-## Milestone 2
+# Milestone 2
+_Do not hesitate to go to the issue links given on this page before attempting to make a pull request or change; **it may have already been done!** This list will likely become outdated, so do not rely on this page for information or 'the list of things to do before Milestone X is released'_
+## Translations
+See our [Transifex page](https://www.transifex.com/arctic-games/supertux/) to help translate Supertux into more languages.
 
-### Translations
-* Extract translatable strings from scripts:
-  - [Mantis 106](http://supertux.lethargik.org/bugs/view.php?id=106)
+## Resources
+Included here are resource issues tagged as [high priority](https://github.com/SuperTux/supertux/labels/priority%3Ahigh) on the supertux issue page, or resources yet to be created for the next release:
+###Images
+* [Ghost Forest Tiles](https://github.com/SuperTux/supertux/issues/112)
 
-### Graphics
-* make "downer" lava tiles for the newer lava graphics. WIP by Sydney.
-* Create stone graphics of Tux: 
-  - Done but could use improvements.
-  - [Mantis 1072](http://supertux.lethargik.org/bugs/view.php?id=1072)
-* Graphics improvements for Tree Boss
+###Sounds
+* [New death sound](https://github.com/SuperTux/supertux/issues/43). This is still up for discussion, so please visit the link.
 
-### Code
-* Having slopes that end in a wall produces Tux to jitter:
-  - [SuperTux/supertux#14](https://github.com/SuperTux/supertux/issues/14)
-* Tux's feet can be seen under the igloo at the end of a level:
-  - [SuperTux/supertux#24](https://github.com/SuperTux/supertux/issues/24)
+## Code
+Included here are code issues tagged as [high priority](https://github.com/SuperTux/supertux/labels/priority%3Ahigh) on the supertux issue page, or features yet to be implemented for the next release
 
-### Levels
-* Remove unreachable badguys in worlds:
-  - Ongoing task, always WIP it seems. Mostly fixed though.
-  - [Mantis 1016](http://supertux.lethargik.org/bugs/view.php?id=1016)
-* Add ghost tree boss to forest world:
-  - [Mantis 1037](http://supertux.lethargik.org/bugs/view.php?id=1037)
+* [Improve font loading time](https://github.com/SuperTux/supertux/issues/94)
 
+* [Wrong tile colours](https://github.com/SuperTux/supertux/issues/146)
+
+* [Arabic not displayed correctly](https://github.com/SuperTux/supertux/issues/97)
+
+## Levels
+We're good for now, but don't hesitate to have a go at [creating your own level]()!
 
 ## Editor
-* Switching layers while Brush Tool is active causes fatal exceptions:
-  - [Mantis 1066](http://supertux.lethargik.org/bugs/view.php?id=1066)
-* The editor claims there is something wrong with a Bonus Block in my level, when there isn't:
-  - [Mantis 1056](http://supertux.lethargik.org/bugs/view.php?id=1056)
-* Snowshot dispensers do not work in the editor:
-  - [Mantis 1055](http://supertux.lethargik.org/bugs/view.php?id=1055)
-* Move this section to the [editor repository](https://github.com/SuperTux/supertux-editor) on GitHub?
+
 
 ## Meta
-* Mailing List archive is outdated
-  - [Mantis 1073](http://supertux.lethargik.org/bugs/view.php?id=1073)
+
