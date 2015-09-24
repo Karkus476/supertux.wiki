@@ -13,7 +13,6 @@ Included here are resource issues tagged as [high priority](https://github.com/S
 * [Ghost Forest Tiles](https://github.com/SuperTux/supertux/issues/112)
 
 ###Sounds
-* [New death sound](https://github.com/SuperTux/supertux/issues/43). This is still up for discussion, so please visit the link.
 
 ## Code
 Included here are code issues tagged as [high priority](https://github.com/SuperTux/supertux/labels/priority%3Ahigh) on the supertux issue page, or features yet to be implemented for the next release
